@@ -30,10 +30,12 @@ function Main() {
           className="flex-1 border rounded px-2 py-1"
           value={text}
           onChange={(e) => setText(e.target.value)}
+          data-testid="todo-input"
         />
         <button
           className="bg-blue-500 text-white px-3 py-1 rounded"
           onClick={handleAdd}
+          data-testid="add-btn"
         >
           Add
         </button>
@@ -44,6 +46,7 @@ function Main() {
           value={filter}
           className="border rounded px-2 py-1"
           onChange={(e) => setFilter(e.target.value as any)}
+          data-testid="filter-select"
         >
           <option value="all">All</option>
           <option value="complete">Complete</option>
@@ -54,6 +57,7 @@ function Main() {
           placeholder="search ..."
           value={search}
           onChange={(e) => setSearch(e.target.value)}
+          data-testid="search-input"
         />
       </div>
       <div className="space-y-2">
